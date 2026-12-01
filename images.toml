@@ -4,7 +4,7 @@ version = "v2.54.1"
 
 [hugo]
 repo = "floryn90/hugo"
-version = "0.170.1"
+version = "0.171.0"
 
 [static-web-server]
 repo = "ghcr.io/static-web-server/static-web-server"
