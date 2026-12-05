@@ -1,0 +1,17 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: BackendTLSPolicy
+metadata:
+  name: resare-com
+  namespace: web
+spec:
+  targetRefs:
+  - group: ''
+    kind: Service
+    name: resare-com
+    sectionName: https
+  validation:
+    caCertificateRefs:
+    - group: ''
+      kind: ConfigMap
+      name: cluster-local-ca
+    hostname: resare-com.web.svc
