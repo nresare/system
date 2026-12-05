@@ -88,7 +88,7 @@ releases:
     version: 10.20.1
   - name: kube-state-metrics
     chart: prometheus-community/kube-state-metrics
-    version: 9.1.0
+    version: 9.1.1
   - name: nats
     chart: nats/nats
     version: 2.15.3
