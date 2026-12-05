@@ -7,6 +7,9 @@ spec:
     - secret:
         name: cluster-local-ca
         key: tls.crt
+    - secret:
+        name: cluster-local-ca-v2
+        key: tls.crt
   target:
     configMap:
       key: ca.crt
