@@ -1,0 +1,20 @@
+apiVersion: trust.cert-manager.io/v1alpha1
+kind: Bundle
+metadata:
+  name: cluster-local-ca-hubble
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+spec:
+  sources:
+    - secret:
+        name: cluster-local-ca
+        key: tls.crt
+    - secret:
+        name: cluster-local-ca-v2
+        key: tls.crt
+  target:
+    configMap:
+      key: ca.crt
+    namespaceSelector:
+      matchLabels:
+        kubernetes.io/metadata.name: kube-system

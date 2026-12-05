@@ -6,8 +6,9 @@ ingress:
 highAvailability:
   requireAntiAffinity: true
   certManager:
-    enabled: true
-    issuerName: letsencrypt
-    issuerKind: ClusterIssuer
+    # The Certificate in extra/ sets P-384; the chart does not expose key options.
+    enabled: false
+tls:
+  existingSecretName: teleport-tls
 persistence:
   volumeSize: 1Gi
