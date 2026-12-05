@@ -10,6 +10,7 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: {{k8s_name}}-tls
 ---
@@ -28,6 +29,7 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: {{k8s_name}}-extra-tls
 {{/has_extra_hostnames}}
