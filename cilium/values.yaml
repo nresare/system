@@ -21,10 +21,24 @@ bgpControlPlane:
   enabled: true
 
 hubble:
+  annotations:
+    # Roll out the daemonset's dual-root trust before renewing certificates.
+    argocd.argoproj.io/sync-wave: "1"
   tls:
     auto:
       method: certmanager
+      privateKey:
+        algorithm: ECDSA
+        size: 384
+        rotationPolicy: Always
       certManagerIssuerRef:
         group: cert-manager.io
         kind: ClusterIssuer
         name: cluster-local
+
+tls:
+  caBundle:
+    enabled: true
+    name: cluster-local-ca-hubble
+    key: ca.crt
+    useSecret: false

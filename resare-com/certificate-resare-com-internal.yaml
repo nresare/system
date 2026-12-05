@@ -14,7 +14,7 @@ spec:
     group: cert-manager.io
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   renewBefore: 360h
   secretName: resare-com-internal-tls

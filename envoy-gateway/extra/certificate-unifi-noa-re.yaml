@@ -11,6 +11,7 @@ spec:
     name: letsencrypt
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: unifi-noa-re-tls
 
