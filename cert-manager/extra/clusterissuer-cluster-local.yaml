@@ -4,4 +4,4 @@ metadata:
   name: cluster-local
 spec:
   ca:
-    secretName: cluster-local-ca
+    secretName: cluster-local-ca-v2
