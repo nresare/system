@@ -13,7 +13,7 @@ spec:
     group: cert-manager.io
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   renewBefore: 360h
   secretName: {{k8s_name}}-internal-tls
