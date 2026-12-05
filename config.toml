@@ -26,6 +26,10 @@ namespace = "acme-dns"
 source = "acme-dns/manifests"
 config = {"/etc/acme-dns/config.cfg" = "acme-dns/config.cfg"}
 
+[[copy]]
+namespace = "resare-com"
+source = "resare-com"
+
 [[helm]]
 namespace = "cert-manager"
 release = "cert-manager"
