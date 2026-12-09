@@ -52,7 +52,7 @@ releases:
     version: 19.0.2
   - name: teleport-kube-agent
     chart: teleport/teleport-kube-agent
-    version: 19.0.2
+    version: 19.0.3
   - name: envoy-gateway
     chart: envoyproxy/gateway-helm
     version: 1.10.0
