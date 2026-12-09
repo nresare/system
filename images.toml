@@ -20,7 +20,7 @@ version = "3.25.0"
 
 [surrealdb]
 repo = "surrealdb/surrealdb"
-version = "v3.3.5"
+version = "v4.1"
 
 [relcoord]
 repo = "public.ecr.aws/portswigger-platform/relcoord"
