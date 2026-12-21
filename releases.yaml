@@ -91,7 +91,7 @@ releases:
     version: 9.2.0
   - name: nats
     chart: nats/nats
-    version: 2.15.3
+    version: 2.15.4
   - name: nack
     chart: nats/nack
     version: 0.36.0
