@@ -73,7 +73,7 @@ releases:
     version: 1.17.0
   - name: loki
     chart: grafana-community/loki
-    version: 22.7.0
+    version: 22.8.0
   - name: tempo
     chart: grafana-community/tempo
     version: 3.2.2
